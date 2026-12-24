@@ -1,0 +1,6 @@
+{
+  "name": "AcadCore Student Information System",
+  "description": "A clean, responsive Student Information System for managing student records, academic programs, course loads, and enrollment reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* AcadCore Institutional Palette: Navy Blue, White, Yellow */
+  --color-navy-950: #06132e;
+  --color-navy-900: #0a1d42;
+  --color-navy-800: #102a63;
+  --color-navy-700: #1a3d8a;
+  --color-navy-100: #dce5f4;
+  --color-navy-50: #ebf0f8;
+
+  --color-sun-600: #8a6500;
+  --color-sun-500: #eab308;
+  --color-sun-400: #f5c518;
+  --color-sun-300: #f9d856;
+  --color-sun-100: #fef8dc;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0a1d42 !important;
+  }
+
+  .print-full {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+}
